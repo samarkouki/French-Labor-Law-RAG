@@ -7,6 +7,7 @@ load_dotenv()
 GROQ_API_KEY=os.environ["GROQ_API_KEY"]
 
 
-EMBEDDING_MODEL="embeddings_bge-m3"
+EMBEDDING_MODEL="BAAI/bge-m3"
 LLM_MODEL="openai/gpt-oss-120b"
 MODERATOR_MODEL="openai/gpt-oss-safeguard-20b"
+
