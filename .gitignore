@@ -6,6 +6,10 @@ __pycache__/
 # C extensions
 *.so
 
+
+# Dossiers & fichiers locaux
+data/
+
 # Distribution / packaging
 .Python
 build/
